@@ -4,7 +4,7 @@ import svgLoader from 'vite-svg-loader'
 import { fileURLToPath, URL } from 'node:url'
 
 /** GitHub Pages 기본 경로. 로컬에서 루트로 띄우려면 `VITE_APP_BASE_URL=/` */
-const rawBase = process.env.VITE_APP_BASE_URL ?? '/kakaotalk/'
+const rawBase = process.env.VITE_APP_BASE_URL ?? '/clone-kakaotalk/'
 const resolvedBaseURL = rawBase.endsWith('/') ? rawBase : `${rawBase}/`
 
 export default defineConfig({

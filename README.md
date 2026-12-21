@@ -31,16 +31,16 @@ npm install
 npm run dev
 ```
 
-- 기본(GitHub Pages와 동일 base): `http://localhost:8080/kakaotalk/`
+- 기본(GitHub Pages와 동일 base): `http://localhost:8080/clone-kakaotalk/`
 - 루트 경로로 개발: `npm run dev:root` → `http://localhost:8080/`
 
 ### base path
 
-`vite.config.js`에서 `VITE_APP_BASE_URL`로 제어합니다. 미설정 시 `/kakaotalk/`입니다.
+`vite.config.js`에서 `VITE_APP_BASE_URL`로 제어합니다. 미설정 시 `/clone-kakaotalk/`입니다.
 
 | 명령 | base |
 |------|------|
-| `npm run dev` | `/kakaotalk/` |
+| `npm run dev` | `/clone-kakaotalk/` |
 | `npm run dev:root` | `/` |
 
 ## GitHub Pages 배포
@@ -52,7 +52,7 @@ npm run dev
 npm run deploy
 ```
 
-배포 URL: `https://<username>.github.io/kakaotalk/`
+배포 URL: `https://<username>.github.io/clone-kakaotalk/`
 
 ## 스크립트 (jonsoft-framework와 동일 패턴)
 
